@@ -4,16 +4,16 @@ Made by me! (0CarterMD0) (with a bit of AI). Inspired by Private Quest on Androi
 
 What works
 
-• Full initial setup from factory reset
-• NUX and forced update skip
-• Fake offline "Owner" account injection
-• Setting the device secret key
-• ADB / Developer Mode toggle
+Full initial setup from factory reset
+NUX and forced update skip
+Fake offline "Owner" account injection
+Setting the device secret key
+ADB / Developer Mode toggle
 
 Tested on
 
-• Meta Quest 2 running HorizonOS late v2.9 (Quest 3 / 3S / Pro might work, haven't tested yet)
-• iOS 27.0.1
+Meta Quest 2 running HorizonOS late v2.9 (Quest 3 / 3S / Pro might work, haven't tested yet)
+iOS 27.0.1
 
 Install
 
@@ -23,6 +23,6 @@ Install
 
 Rules / Info
 
-• Closed-source for now (might open-source later depending on how people react).
-• Please don't say this is your own.
-• Use at your own risk.
+Closed-source for now (might open-source later depending on how people react).
+Please don't say this is your own.
+Use at your own risk.
